@@ -1,0 +1,59 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies
+node_modules/
+vendor/
+composer.lock
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+*.exe
+
+# Logs
+*.log
+logs/
+error_log
+
+# Cache
+.cache/
+*.cache
+__pycache__/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# Database backups
+*.sql
+!database/crud_estudiantes.sql
+
+# Session files
+sessions/
+
+# Upload files (if applicable)
+uploads/
+storage/
+
+# IDE Config
+*.sublime-project
+*.sublime-workspace
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Debug
+debug.log
